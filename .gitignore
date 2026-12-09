@@ -1,0 +1,4 @@
+node_modules/
+*.rea.json
+rea-batch-summary.json
+*.log

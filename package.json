@@ -1,0 +1,21 @@
+{
+  "name": "rea-remake-cli",
+  "version": "0.1.0",
+  "description": "REA remake CLI — analyze ANYTHING from the shell: detect, strings, secrets, entropy, and batch scans, with JSON output.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "rea": "./src/cli.js"
+  },
+  "dependencies": {
+    "rea-remake-anything": "file:../rea-remake-anything"
+  },
+  "files": ["src"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node src/cli.js version && node src/cli.js detect src/cli.js"
+  },
+  "keywords": ["reverse-engineering", "cli", "analysis", "forensics", "rea"]
+}
